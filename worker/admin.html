@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Administración | Ruta Mayorista</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/admin.js"></script>
+</head>
+<body>
+<header><div class="header-inner"><a class="brand" href="/">Ruta <b>Mayorista</b></a><form action="/admin/logout" method="post"><button class="secondary" type="submit">Cerrar sesión</button></form></div></header>
+<main class="admin-page">
+<div class="intro"><div><h1>Editar catálogo<span>.</span></h1><p>Actualiza los productos y la oferta de cada pasillo.</p></div></div>
+<section class="panel search-panel">
+<form id="catalog-form" class="admin-form">
+<label>Pasillo <select id="admin-zone" disabled></select></label>
+<label>Productos, uno por línea <textarea id="admin-items" rows="6" disabled></textarea></label>
+<label>Producto en oferta <input id="admin-name" required maxlength="80" disabled></label>
+<label>Precio de oferta <input id="admin-price" required maxlength="80" disabled></label>
+<label>Descuento <input id="admin-discount" required maxlength="5" placeholder="-15%" disabled></label>
+<button type="submit" class="primary" disabled>Guardar cambios</button>
+<p id="admin-status" role="status">Cargando catálogo…</p>
+</form>
+</section></main>
+</body></html>

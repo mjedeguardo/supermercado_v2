@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acceso administrativo | Ruta Mayorista</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="header-inner"><a class="brand" href="/">Ruta <b>Mayorista</b></a></div></header>
+<main class="admin-page">
+<div class="intro"><div><h1>Acceso administrativo<span>.</span></h1><p>Introduce tu ID y contraseña para editar el catálogo.</p></div></div>
+<section class="panel search-panel">
+<form action="/admin/login" method="post" class="admin-form">
+<label>ID de administrador <input name="id" autocomplete="username" maxlength="80" required></label>
+<label>Contraseña <input name="password" type="password" autocomplete="current-password" maxlength="128" required></label>
+{{error}}
+<button type="submit" class="primary">Entrar al panel</button>
+<a href="/">Volver al mapa</a>
+</form>
+</section></main>
+</body></html>
